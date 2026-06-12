@@ -1,0 +1,4 @@
+images/
+.playwright-mcp/
+*.DS_Store
+Thumbs.db
